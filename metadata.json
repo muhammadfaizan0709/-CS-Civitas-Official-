@@ -1,0 +1,6 @@
+{
+  "name": "CS CIVITAS — University of Sahiwal",
+  "description": "Official digital identity and social media portal for CS CIVITAS, the Computer Science student society at the University of Sahiwal. Connecting Minds, Building Futures.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
